@@ -1,3 +1,4 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -108,5 +109,11 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    background: hsl(165, 75%, 65%) !important;
+  }
+
+  #root {
+    background: hsl(165, 75%, 65%) !important;
+    min-height: 100vh;
   }
 }
