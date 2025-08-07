@@ -56,7 +56,7 @@ const NotebookLM = () => {
   };
 
   return (
-    <div className="h-screen bg-[hsl(165,75%,65%)] flex flex-col">
+    <div className="h-screen bg-background flex flex-col">
       {/* Header */}
       <header className="flex items-center justify-between px-6 py-4 bg-panel border-b border-panel-border">
         <div className="flex items-center gap-3">

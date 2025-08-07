@@ -8,9 +8,8 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Mint gradient background */
-    --background-gradient: linear-gradient(135deg, hsl(165, 82%, 51%), hsl(158, 64%, 52%));
-    --background: 158 64% 52%;
+    /* Solid mint background to match user image */
+    --background: 165 75% 65%;
     --foreground: 0 0% 100%;
 
     /* Dark panels */
