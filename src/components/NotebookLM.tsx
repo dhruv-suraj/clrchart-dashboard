@@ -188,59 +188,6 @@ const NotebookLM = () => {
             </div>
           </div>
         </div>
-
-        {/* Studio Panel */}
-        <div className="w-80 bg-panel border-l border-panel-border">
-          <div className="p-4 border-b border-panel-border">
-            <h2 className="text-sm font-medium text-foreground">Studio</h2>
-          </div>
-          
-          <div className="p-4 space-y-4">
-            <Card className="p-4 bg-panel-secondary border-panel-border hover:bg-panel-tertiary transition-colors cursor-pointer">
-              <div className="flex items-center gap-3 mb-2">
-                <Mic className="w-5 h-5 text-primary" />
-                <span className="text-sm font-medium text-foreground">Audio Overview</span>
-              </div>
-            </Card>
-
-            <Card className="p-4 bg-panel-secondary border-panel-border hover:bg-panel-tertiary transition-colors cursor-pointer">
-              <div className="flex items-center gap-3 mb-2">
-                <Video className="w-5 h-5 text-primary" />
-                <span className="text-sm font-medium text-foreground">Video Overview</span>
-              </div>
-            </Card>
-
-            <Card className="p-4 bg-panel-secondary border-panel-border hover:bg-panel-tertiary transition-colors cursor-pointer">
-              <div className="flex items-center gap-3 mb-2">
-                <Brain className="w-5 h-5 text-primary" />
-                <span className="text-sm font-medium text-foreground">Mind Map</span>
-              </div>
-            </Card>
-
-            <Card className="p-4 bg-panel-secondary border-panel-border hover:bg-panel-tertiary transition-colors cursor-pointer">
-              <div className="flex items-center gap-3 mb-2">
-                <BarChart className="w-5 h-5 text-primary" />
-                <span className="text-sm font-medium text-foreground">Reports</span>
-              </div>
-            </Card>
-          </div>
-
-          <div className="p-4 text-center">
-            <p className="text-xs text-muted-foreground mb-4">
-              Studio output will be saved here.
-            </p>
-            <p className="text-xs text-muted-foreground">
-              After adding sources, click to add Audio Overview, Study Guide, Mind Map, and more!
-            </p>
-          </div>
-
-          <div className="absolute bottom-4 right-4">
-            <Button className="bg-panel-secondary text-foreground hover:bg-panel-tertiary border border-panel-border rounded-full">
-              <Plus className="w-4 h-4 mr-2" />
-              Add note
-            </Button>
-          </div>
-        </div>
       </div>
     </div>
   );
